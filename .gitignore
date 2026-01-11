@@ -1,0 +1,42 @@
+# ========== Python ==========
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# ========== Virtual Environments ==========
+.venv/
+venv/
+env/
+
+# ========== Kaggle / Datasets (includes images + CSVs) ==========
+Data/
+*.csv
+
+# ========== Trained Models & Weights ==========
+*.pth
+*.pt
+*.pkl
+*.h5
+*.joblib
+
+# ========== Outputs / Generated Files ==========
+Output_images/
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.log
+
+# ========== Submissions ==========
+submission.csv
+sample_submission.csv
+
+# ========== IDE ==========
+.vscode/
+*.code-workspace
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
